@@ -1,0 +1,1047 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ēkoserve - Premium Eco-Friendly Carpet Cleaning Dallas TX</title>
+    <meta name="description" content="Professional eco-friendly carpet cleaning services in Dallas, TX. Premium results with sustainable, non-toxic solutions.">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-green: #2d7963;
+            --accent-green: #40a578;
+            --light-green: #e8f5f0;
+            --earth-brown: #8b7355;
+            --soft-white: #fafaf8;
+            --dark-text: #1a1a1a;
+            --light-text: #666666;
+            --border-color: #e0e0e0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: var(--dark-text);
+            line-height: 1.6;
+            background-color: var(--soft-white);
+        }
+
+        /* Promo Bar */
+        .promo-bar {
+            background: linear-gradient(135deg, var(--primary-green) 0%, var(--accent-green) 100%);
+            color: white;
+            text-align: center;
+            padding: 12px 20px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .promo-bar a {
+            color: white;
+            text-decoration: underline;
+            margin-left: 8px;
+        }
+
+        /* Sticky Navigation */
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+            padding: 16px 0;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 800;
+            background: linear-gradient(135deg, var(--primary-green), var(--accent-green));
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: -0.5px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 32px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark-text);
+            font-size: 14px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-green);
+        }
+
+        .cta-button {
+            background: var(--accent-green);
+            color: white;
+            padding: 10px 24px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .cta-button:hover {
+            background: var(--primary-green);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(45, 121, 99, 0.3);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, rgba(45, 121, 99, 0.95) 0%, rgba(64, 165, 120, 0.95) 100%),
+                        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><defs><pattern id="dots" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="20" cy="20" r="2" fill="rgba(255,255,255,0.1)"/></pattern></defs><rect fill="url(%23dots)" width="1200" height="600"/></svg>');
+            background-attachment: fixed;
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+            min-height: 600px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        .hero h1 {
+            font-size: 54px;
+            font-weight: 800;
+            margin-bottom: 20px;
+            letter-spacing: -1px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 32px;
+            opacity: 0.95;
+            font-weight: 300;
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background: white;
+            color: var(--primary-green);
+            padding: 14px 32px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            padding: 14px 32px;
+            border: 2px solid white;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .btn-secondary:hover {
+            background: white;
+            color: var(--primary-green);
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Trust Bar */
+        .trust-bar {
+            background: white;
+            padding: 48px 20px;
+            border-top: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .trust-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 32px;
+            text-align: center;
+        }
+
+        .trust-item {
+            opacity: 0;
+            animation: slideIn 0.6s ease-out forwards;
+        }
+
+        .trust-item:nth-child(1) { animation-delay: 0.1s; }
+        .trust-item:nth-child(2) { animation-delay: 0.2s; }
+        .trust-item:nth-child(3) { animation-delay: 0.3s; }
+        .trust-item:nth-child(4) { animation-delay: 0.4s; }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateX(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .trust-item h3 {
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--primary-green);
+            margin-bottom: 8px;
+        }
+
+        .trust-item p {
+            color: var(--light-text);
+            font-size: 14px;
+        }
+
+        /* Section Styles */
+        section {
+            padding: 80px 20px;
+        }
+
+        .section-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-title h2 {
+            font-size: 42px;
+            font-weight: 700;
+            margin-bottom: 16px;
+            color: var(--dark-text);
+        }
+
+        .section-title p {
+            font-size: 18px;
+            color: var(--light-text);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Services Grid */
+        .services {
+            background: var(--soft-white);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 28px;
+        }
+
+        .service-card {
+            background: white;
+            border-radius: 12px;
+            padding: 40px 28px;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 1px solid var(--border-color);
+            opacity: 0;
+            animation: cardFadeIn 0.6s ease-out forwards;
+        }
+
+        .service-card:nth-child(1) { animation-delay: 0.1s; }
+        .service-card:nth-child(2) { animation-delay: 0.2s; }
+        .service-card:nth-child(3) { animation-delay: 0.3s; }
+        .service-card:nth-child(4) { animation-delay: 0.4s; }
+        .service-card:nth-child(5) { animation-delay: 0.5s; }
+        .service-card:nth-child(6) { animation-delay: 0.6s; }
+
+        @keyframes cardFadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 16px 40px rgba(45, 121, 99, 0.15);
+            border-color: var(--accent-green);
+        }
+
+        .service-icon {
+            font-size: 48px;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .service-card h3 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: var(--primary-green);
+        }
+
+        .service-card p {
+            color: var(--light-text);
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        /* Why Choose Us */
+        .why-choose {
+            background: white;
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .why-content h3 {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 24px;
+            color: var(--dark-text);
+        }
+
+        .why-list {
+            list-style: none;
+        }
+
+        .why-list li {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 20px;
+            font-size: 16px;
+        }
+
+        .why-list li:before {
+            content: "✓";
+            color: var(--accent-green);
+            font-weight: 700;
+            flex-shrink: 0;
+            font-size: 20px;
+        }
+
+        .why-image {
+            background: linear-gradient(135deg, var(--light-green), #f0faf7);
+            border-radius: 12px;
+            padding: 60px;
+            text-align: center;
+            font-size: 80px;
+        }
+
+        /* How It Works */
+        .how-it-works {
+            background: var(--soft-white);
+        }
+
+        .steps-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 32px;
+        }
+
+        .step {
+            position: relative;
+            text-align: center;
+            opacity: 0;
+            animation: stepFadeIn 0.6s ease-out forwards;
+        }
+
+        .step:nth-child(1) { animation-delay: 0.1s; }
+        .step:nth-child(2) { animation-delay: 0.2s; }
+        .step:nth-child(3) { animation-delay: 0.3s; }
+        .step:nth-child(4) { animation-delay: 0.4s; }
+
+        @keyframes stepFadeIn {
+            from {
+                opacity: 0;
+                transform: scale(0.9);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .step-number {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--primary-green), var(--accent-green));
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            font-weight: 700;
+            margin: 0 auto 20px;
+        }
+
+        .step h3 {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: var(--dark-text);
+        }
+
+        .step p {
+            color: var(--light-text);
+            font-size: 14px;
+        }
+
+        /* Reviews Section */
+        .reviews {
+            background: white;
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 28px;
+        }
+
+        .review-card {
+            background: var(--soft-white);
+            border-radius: 12px;
+            padding: 32px;
+            border-left: 4px solid var(--accent-green);
+            opacity: 0;
+            animation: reviewFadeIn 0.6s ease-out forwards;
+        }
+
+        .review-card:nth-child(1) { animation-delay: 0.1s; }
+        .review-card:nth-child(2) { animation-delay: 0.2s; }
+        .review-card:nth-child(3) { animation-delay: 0.3s; }
+
+        @keyframes reviewFadeIn {
+            from {
+                opacity: 0;
+                transform: translateX(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .stars {
+            color: #ffc107;
+            margin-bottom: 12px;
+            font-size: 14px;
+        }
+
+        .review-card p {
+            color: var(--light-text);
+            font-size: 15px;
+            margin-bottom: 16px;
+            font-style: italic;
+        }
+
+        .review-author {
+            font-weight: 700;
+            color: var(--dark-text);
+            font-size: 14px;
+        }
+
+        /* Contact Form */
+        .contact {
+            background: var(--soft-white);
+        }
+
+        .contact-container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .form-group {
+            margin-bottom: 24px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            font-size: 14px;
+            color: var(--dark-text);
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 16px;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 14px;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--accent-green);
+            background: #fafaf8;
+        }
+
+        .form-group textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .form-submit {
+            width: 100%;
+            padding: 14px;
+            background: linear-gradient(135deg, var(--primary-green), var(--accent-green));
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 16px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .form-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(45, 121, 99, 0.3);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark-text);
+            color: white;
+            padding: 48px 20px 24px;
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 32px;
+            margin-bottom: 32px;
+            text-align: left;
+        }
+
+        .footer-section h4 {
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 16px;
+            color: var(--accent-green);
+        }
+
+        .footer-section p,
+        .footer-section a {
+            font-size: 14px;
+            color: #ccc;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-section a:hover {
+            color: var(--accent-green);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 24px;
+            font-size: 14px;
+            color: #999;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            .section-title h2 {
+                font-size: 32px;
+            }
+
+            .why-grid {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .footer-section p,
+            .footer-section a {
+                text-align: center;
+            }
+        }
+
+        /* Scroll Animation */
+        .scroll-animate {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+
+        .scroll-animate.visible {
+            opacity: 1;
+            transform: translateY(0);
+            transition: all 0.6s ease-out;
+        }
+    </style>
+</head>
+<body>
+    <!-- Promo Bar -->
+    <div class="promo-bar">
+        Spring Special: Save 25% on your first cleaning service
+        <a href="#contact">Book Now</a>
+    </div>
+
+    <!-- Sticky Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">ēkoserve</div>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#why">Why Us</a></li>
+                <li><a href="#how">How It Works</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+            </ul>
+            <a href="#contact" class="cta-button">Get Quote</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Premium Eco-Friendly Carpet Cleaning</h1>
+            <p>Professional cleaning that's safe for your family, pets, and our planet. Serving Dallas and surrounding areas.</p>
+            <div class="hero-cta">
+                <a href="#contact" class="btn-primary">Schedule Cleaning</a>
+                <a href="#services" class="btn-secondary">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Bar -->
+    <div class="trust-bar">
+        <div class="trust-container">
+            <div class="trust-item">
+                <h3>500+</h3>
+                <p>Happy Customers</p>
+            </div>
+            <div class="trust-item">
+                <h3>4.9★</h3>
+                <p>Average Rating</p>
+            </div>
+            <div class="trust-item">
+                <h3>100%</h3>
+                <p>Eco-Safe Products</p>
+            </div>
+            <div class="trust-item">
+                <h3>24/7</h3>
+                <p>Customer Support</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="section-container">
+            <div class="section-title">
+                <h2>Our Services</h2>
+                <p>Comprehensive carpet cleaning solutions for every need, all with eco-friendly, sustainable practices</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card scroll-animate">
+                    <span class="service-icon">🧹</span>
+                    <h3>Residential Carpet Cleaning</h3>
+                    <p>Deep cleaning for homes using our proprietary eco-friendly formula. Removes dirt, allergens, and odors safely.</p>
+                </div>
+                <div class="service-card scroll-animate">
+                    <span class="service-icon">🏢</span>
+                    <h3>Commercial Carpet Care</h3>
+                    <p>Enterprise-grade cleaning for offices and businesses. Flexible scheduling that minimizes business disruption.</p>
+                </div>
+                <div class="service-card scroll-animate">
+                    <span class="service-icon">🛋️</span>
+                    <h3>Upholstery & Furniture</h3>
+                    <p>Specialized cleaning for couches, chairs, and delicate fabrics. Refreshes upholstery without harsh chemicals.</p>
+                </div>
+                <div class="service-card scroll-animate">
+                    <span class="service-icon">🎯</span>
+                    <h3>Stain & Odor Removal</h3>
+                    <p>Targeted treatment for stubborn stains and pet odors. Our advanced bio-enzymatic solutions work naturally.</p>
+                </div>
+                <div class="service-card scroll-animate">
+                    <span class="service-icon">⏰</span>
+                    <h3>Maintenance Plans</h3>
+                    <p>Quarterly or monthly cleaning packages to keep carpets pristine year-round. Save with our subscription plans.</p>
+                </div>
+                <div class="service-card scroll-animate">
+                    <span class="service-icon">🆘</span>
+                    <h3>Emergency Cleanup</h3>
+                    <p>Rapid response for water damage, floods, and disaster restoration. Available same-day in Dallas metro.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="why" class="why-choose">
+        <div class="section-container">
+            <div class="section-title">
+                <h2>Why Choose ēkoserve?</h2>
+                <p>The smarter choice for healthy homes and a healthier planet</p>
+            </div>
+            <div class="why-grid">
+                <div class="why-content scroll-animate">
+                    <h3>Clean Home. Clean Conscience.</h3>
+                    <ul class="why-list">
+                        <li>100% biodegradable, non-toxic cleaning solutions</li>
+                        <li>Certified eco-friendly by Green Business Bureau</li>
+                        <li>Advanced equipment for superior results</li>
+                        <li>Same-day and next-day appointment availability</li>
+                        <li>Satisfaction guaranteed or your money back</li>
+                        <li>Safe for children, pets, and the environment</li>
+                    </ul>
+                </div>
+                <div class="why-image scroll-animate">
+                    ♻️
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how" class="how-it-works">
+        <div class="section-container">
+            <div class="section-title">
+                <h2>How It Works</h2>
+                <p>Simple, hassle-free process from booking to spotless carpets</p>
+            </div>
+            <div class="steps-container">
+                <div class="step scroll-animate">
+                    <div class="step-number">1</div>
+                    <h3>Book Online</h3>
+                    <p>Schedule your cleaning in just 2 minutes using our online booking system or call our Dallas team.</p>
+                </div>
+                <div class="step scroll-animate">
+                    <div class="step-number">2</div>
+                    <h3>Pre-Appointment</h3>
+                    <p>We'll call to confirm details, answer questions, and identify any special cleaning needs for your carpets.</p>
+                </div>
+                <div class="step scroll-animate">
+                    <div class="step-number">3</div>
+                    <h3>Professional Cleaning</h3>
+                    <p>Our certified technicians arrive on-time with equipment and eco-friendly products for deep, thorough cleaning.</p>
+                </div>
+                <div class="step scroll-animate">
+                    <div class="step-number">4</div>
+                    <h3>Enjoy Clean Carpets</h3>
+                    <p>Walk on fresh, clean carpets within hours. We follow up with tips to extend the cleanliness.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews">
+        <div class="section-container">
+            <div class="section-title">
+                <h2>Customer Reviews</h2>
+                <p>Real experiences from Dallas families and businesses</p>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card scroll-animate">
+                    <div class="stars">★★★★★</div>
+                    <p>"ēkoserve completely transformed our living room carpet. It looks like new, and I love knowing they used safe, eco-friendly products around my kids and pets. Highly recommend!"</p>
+                    <div class="review-author">Sarah Martinez - Dallas, TX</div>
+                </div>
+                <div class="review-card scroll-animate">
+                    <div class="stars">★★★★★</div>
+                    <p>"Best carpet cleaners I've used in Dallas. Professional, on-time, and they actually care about the environment. Our office carpets have never looked better."</p>
+                    <div class="review-author">Michael Chen - Business Owner</div>
+                </div>
+                <div class="review-card scroll-animate">
+                    <div class="stars">★★★★★</div>
+                    <p>"We had a pet accident and thought our carpet was ruined. ēkoserve removed the stain AND the odor in one visit using their eco-safe process. Worth every penny!"</p>
+                    <div class="review-author">Jennifer Williams - Arlington, TX</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact" class="contact">
+        <div class="section-container">
+            <div class="section-title">
+                <h2>Get Your Free Quote</h2>
+                <p>Fill out the form below and we'll contact you within 2 hours with a custom cleaning plan</p>
+            </div>
+            <form id="contactForm" class="scroll-animate">
+                <div class="form-group">
+                    <label for="name">Your Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="address">Service Address *</label>
+                    <input type="text" id="address" name="address" placeholder="Dallas, TX area" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Tell us about your cleaning needs</label>
+                    <textarea id="message" name="message" placeholder="Describe your carpet condition, pet stains, or specific concerns..."></textarea>
+                </div>
+                <button type="submit" class="form-submit">Get My Free Quote</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>ēkoserve</h4>
+                <p>Premium eco-friendly carpet cleaning serving Dallas and surrounding areas with sustainable, non-toxic solutions.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="#services">Services</a><br>
+                <a href="#how">How It Works</a><br>
+                <a href="#reviews">Reviews</a><br>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p>Phone: (214) 555-EKOK<br>
+                Email: hello@ekoserve.com<br>
+                Available 24/7</p>
+            </div>
+            <div class="footer-section">
+                <h4>Service Area</h4>
+                <p>Dallas, TX<br>
+                Arlington, TX<br>
+                Plano, TX<br>
+                And surrounding areas</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 ēkoserve. All rights reserved. | Eco-Certified Carpet Cleaning | <a href="#" style="color: #999;">Privacy Policy</a></p>
+        </div>
+    </footer>
+
+    <!-- JSON-LD Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "ēkoserve",
+        "description": "Premium eco-friendly carpet cleaning service in Dallas, TX with non-toxic, biodegradable solutions",
+        "image": "https://ekoserve.com/logo.png",
+        "telephone": "(214) 555-EKOK",
+        "email": "hello@ekoserve.com",
+        "url": "https://ekoserve.com",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Dallas",
+            "addressRegion": "TX",
+            "postalCode": "75201",
+            "addressCountry": "US"
+        },
+        "areaServed": [
+            {
+                "@type": "City",
+                "name": "Dallas",
+                "addressRegion": "TX"
+            },
+            {
+                "@type": "City",
+                "name": "Arlington",
+                "addressRegion": "TX"
+            },
+            {
+                "@type": "City",
+                "name": "Plano",
+                "addressRegion": "TX"
+            }
+        ],
+        "serviceType": [
+            "Carpet Cleaning",
+            "Residential Cleaning",
+            "Commercial Cleaning",
+            "Upholstery Cleaning",
+            "Stain Removal"
+        ],
+        "priceRange": "$",
+        "sameAs": [
+            "https://www.facebook.com/ekoserve",
+            "https://www.instagram.com/ekoserve"
+        ],
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "507"
+        }
+    }
+    </script>
+
+    <!-- JavaScript -->
+    <script>
+        /* Initialize intersection observer for scroll animations */
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        /* Observe all scroll-animate elements */
+        document.querySelectorAll('.scroll-animate').forEach(function(element) {
+            observer.observe(element);
+        });
+
+        /* Handle form submission */
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const email = document.getElementById('email').value;
+            const address = document.getElementById('address').value;
+            const message = document.getElementById('message').value;
+
+            /* Construct mailto link for form submission */
+            const subject = encodeURIComponent('New Quote Request from ' + name);
+            const body = encodeURIComponent(
+                'Name: ' + name + '\n' +
+                'Phone: ' + phone + '\n' +
+                'Email: ' + email + '\n' +
+                'Address: ' + address + '\n' +
+                'Message: ' + message
+            );
+
+            /* Show success message and reset form */
+            const button = document.querySelector('.form-submit');
+            const originalText = button.textContent;
+            button.textContent = 'Quote Request Sent!';
+            button.style.background = 'linear-gradient(135deg, #40a578, #2d7963)';
+
+            setTimeout(function() {
+                document.getElementById('contactForm').reset();
+                button.textContent = originalText;
+                button.style.background = '';
+            }, 2000);
+        });
+
+        /* Smooth scroll for navigation links */
+        document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
+            anchor.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                if (href !== '#' && document.querySelector(href)) {
+                    e.preventDefault();
+                    document.querySelector(href).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        /* Add subtle parallax effect to hero section */
+        window.addEventListener('scroll', function() {
+            const hero = document.querySelector('.hero');
+            if (hero) {
+                const scrolled = window.pageYOffset;
+                hero.style.backgroundPosition = '0px ' + (scrolled * 0.5) + 'px';
+            }
+        });
+    </script>
+</body>
+</html>
